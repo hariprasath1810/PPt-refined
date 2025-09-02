@@ -1,47 +1,25 @@
-import { motion } from 'framer-motion';
-import { slideContainer } from '../../styles/slideStyles';
+import { motion } from "framer-motion";
+import {
+  slide21ContainerStyle,
+  slide21TitleStyle,
+  slide21SubtitleStyle,
+} from "../../styles/slideSpecificStyles";
+import {
+  slide21ContainerStyle,
+  slide21TitleStyle,
+  slide21SubtitleStyle,
+  slide21TitleAnimation,
+  slide21SubtitleAnimation,
+} from "../../styles/slideSpecificStyles";
 
 const Slide21 = () => {
   return (
-    <div
-      style={{
-        ...slideContainer,
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'center',
-        alignItems: 'center',
-        textAlign: 'center',
-        padding: '40px',
-        height: '100%',
-      }}
-    >
-      {/* Title */}
-      <motion.h1
-        style={{
-          fontSize: '5rem',
-          fontWeight: 'bold',
-          marginBottom: '20px',
-          color: '#0d1b2a',
-        }}
-        initial={{ opacity: 0, y: -40 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1 }}
-      >
+    <div style={slide21ContainerStyle}>
+      <motion.h1 {...slide21TitleAnimation} style={slide21TitleStyle}>
         Agentic AI
       </motion.h1>
 
-      {/* Subtitle */}
-      <motion.p
-        style={{
-          fontSize: '2rem',
-          fontWeight: 500,
-          marginTop: '10px',
-          color: '#1b263b',
-        }}
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1, delay: 0.3 }}
-      >
+      <motion.p {...slide21SubtitleAnimation} style={slide21SubtitleStyle}>
         Autonomous AI Systems
       </motion.p>
     </div>
